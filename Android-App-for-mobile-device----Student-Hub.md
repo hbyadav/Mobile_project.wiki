@@ -7,8 +7,6 @@ The home screen contains options for users to sign up for the app, login to the 
 
 <img src="https://user-images.githubusercontent.com/39749061/88755766-7c720b80-d127-11ea-9cc6-eb034282fdc5.png" width="300">
 
-<img src="https://user-images.githubusercontent.com/39749061/88849383-660f9280-d1af-11ea-8a86-15d97218d04f.png" width="300">
-
 **Home Screen**
 
 ### Sign Up
@@ -33,7 +31,7 @@ Once entered, they are redirected to the Login screen. Here, the username and pa
 ### The Hub
 Once logged in, the user is redirected the main Hub screen. On the Home tab, the user can see their profile information. There are also buttons to update their profile information as well as log out of the app. 
 
-<img src="https://user-images.githubusercontent.com/39749061/88756515-72e9a300-d129-11ea-94bf-d51995049e36.png" width="300">
+<img src="https://user-images.githubusercontent.com/39749061/88849383-660f9280-d1af-11ea-8a86-15d97218d04f.png" width="300">
 
 **The Hub: Home Tab**
 
