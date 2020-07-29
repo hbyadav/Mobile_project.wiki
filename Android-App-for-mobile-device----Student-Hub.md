@@ -7,7 +7,7 @@ The home screen contains options for users to sign up for the app, login to the 
 
 <img src="https://user-images.githubusercontent.com/39749061/88755766-7c720b80-d127-11ea-9cc6-eb034282fdc5.png" width="300">
 
-<img src="https://user-images.githubusercontent.com/39749061/88849383-660f9280-d1af-11ea-8a86-15d97218d04f.png" width="300"
+<img src="https://user-images.githubusercontent.com/39749061/88849383-660f9280-d1af-11ea-8a86-15d97218d04f.png" width="300">
 
 **Home Screen**
 
