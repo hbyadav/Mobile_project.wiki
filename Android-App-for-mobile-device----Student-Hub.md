@@ -1,6 +1,6 @@
 # Mobile Exam - Student Hub
 ![android-chrome-192x192](https://user-images.githubusercontent.com/39749061/88755972-ef7b8200-d127-11ea-8bef-61f54ae1e50f.png)
-
+<img src="https://user-images.githubusercontent.com/39749061/88849383-660f9280-d1af-11ea-8a86-15d97218d04f.png" width="300"
 ## User Interface
 ### Startup
 The home screen contains options for users to sign up for the app, login to the app (returning users), view the weather activity, and see the most recent news. The weather fragment is also available within the tab layout after logging into the app (the news activities would hopefully be added in future updates, but are currently only available from the home page). 
